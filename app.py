@@ -19,7 +19,7 @@ SARAN = {
 BULAN = ["Januari", "Februari", "Maret", "April", "Mei", "Juni", "Juli",
          "Agustus", "September", "Oktober", "November", "Desember"]
 HARI = ["Senin", "Selasa", "Rabu", "Kamis", "Jumat", "Sabtu", "Minggu"]
-MIN_NAIK = 0.5  # kWh/hari: kenaikan kelompok di bawah ini dianggap tidak berarti (sama dengan notebook)
+MIN_NAIK = 0.5  
 
 # Palet hijau
 GELAP, HIJAU, HIJAU_MUDA, AMBER = "#0d2a1a", "#22a64a", "#bfe3c8", "#e39a2d"
